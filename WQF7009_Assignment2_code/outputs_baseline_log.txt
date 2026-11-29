@@ -1,0 +1,13 @@
+﻿Downloading: "https://download.pytorch.org/models/vgg16-397923af.pth" to ~/.cache\torch\hub\checkpoints\vgg16-397923af.pth
+epoch 1 loss 0.8388
+epoch 2 loss 0.3537
+epoch 3 loss 0.2319
+epoch 4 loss 0.1238
+epoch 5 loss 0.0692
+epoch 6 loss 0.0465
+epoch 7 loss 0.0220
+epoch 8 loss 0.0123
+epoch 9 loss 0.0401
+epoch 10 loss 0.0056
+test_original_394 {'n': 394, 'accuracy': 0.7563451776649747, 'macro_f1': 0.7164016273062556, 'tumour_vs_none_sensitivity': 0.8512110726643599}
+test_dedup {'n': 250, 'accuracy': 0.708, 'macro_f1': 0.6507510706194095, 'tumour_vs_none_sensitivity': 0.8669527896995708}

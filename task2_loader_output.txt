@@ -1,0 +1,11 @@
+﻿TRAIN_ROOT: data/brain_mri/training | images: 2870
+TEST_ROOT : data/brain_mri/testing | images: 394
+train class_to_idx: {'glioma_tumor': 0, 'meningioma_tumor': 1, 'no_tumor': 2, 'pituitary_tumor': 3}
+test  class_to_idx: {'glioma_tumor': 0, 'meningioma_tumor': 1, 'no_tumor': 2, 'pituitary_tumor': 3}
+class mappings agree: True
+train {'glioma_tumor': 826, 'meningioma_tumor': 822, 'no_tumor': 395, 'pituitary_tumor': 827}
+test {'glioma_tumor': 100, 'meningioma_tumor': 115, 'no_tumor': 105, 'pituitary_tumor': 74}
+sample tensor shape: (3, 255, 255) label: glioma_tumor
+exact duplicates inside train: 93
+exact duplicates inside test : 80
+identical files shared by train and test: 64

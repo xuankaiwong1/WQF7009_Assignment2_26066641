@@ -1,0 +1,89 @@
+{
+ "n_images": 92,
+ "overall_mean": {
+  "brain_area_fraction": 0.49845630337732927,
+  "lrp_pos_in_brain": 0.5542264210627131,
+  "gradcam_in_brain": 0.6053275450578203,
+  "spearman": 0.09656317518531123,
+  "top15_iou": 0.12997381160598298,
+  "lrp_conservation_ratio": 0.07389432508168647,
+  "lrp_deletion_auc": 0.34907605401847674,
+  "lrp_insertion_auc": 0.7093338096595329,
+  "gradcam_deletion_auc": 0.30890719369863684,
+  "gradcam_insertion_auc": 0.6034065817037354,
+  "random_deletion_auc": 0.34656656865516433,
+  "random_insertion_auc": 0.49851175543406734
+ },
+ "overall_std": {
+  "brain_area_fraction": 0.15802126552170692,
+  "lrp_pos_in_brain": 0.21939228585155834,
+  "gradcam_in_brain": 0.2815523194299624,
+  "spearman": 0.11675485653790613,
+  "top15_iou": 0.05861705002736073,
+  "lrp_conservation_ratio": 0.04132125891479925,
+  "lrp_deletion_auc": 0.2211674635858961,
+  "lrp_insertion_auc": 0.202098513536275,
+  "gradcam_deletion_auc": 0.22601942137097406,
+  "gradcam_insertion_auc": 0.22873584115193318,
+  "random_deletion_auc": 0.20265716748565377,
+  "random_insertion_auc": 0.2202902171089848
+ },
+ "per_class_mean": {
+  "glioma_tumor": {
+   "brain_area_fraction": 0.49237882653061227,
+   "lrp_pos_in_brain": 0.6155373573303222,
+   "gradcam_in_brain": 0.6317954304814338,
+   "spearman": 0.07021889337963444,
+   "top15_iou": 0.12471150177563872,
+   "lrp_conservation_ratio": 0.05369417050657863,
+   "lrp_deletion_auc": 0.11793115556240082,
+   "lrp_insertion_auc": 0.7600714039802551,
+   "gradcam_deletion_auc": 0.13643198266625403,
+   "gradcam_insertion_auc": 0.5207682585716248,
+   "random_deletion_auc": 0.5819937288761139,
+   "random_insertion_auc": 0.7325202751159668
+  },
+  "meningioma_tumor": {
+   "brain_area_fraction": 0.5574123086734695,
+   "lrp_pos_in_brain": 0.6292684850096703,
+   "gradcam_in_brain": 0.6439681513607503,
+   "spearman": 0.12110484709502714,
+   "top15_iou": 0.14281137200715271,
+   "lrp_conservation_ratio": 0.09565197086032207,
+   "lrp_deletion_auc": 0.4606869053840637,
+   "lrp_insertion_auc": 0.8852723693847656,
+   "gradcam_deletion_auc": 0.430120677947998,
+   "gradcam_insertion_auc": 0.8278213047981262,
+   "random_deletion_auc": 0.17193842560052872,
+   "random_insertion_auc": 0.36326028645038605
+  },
+  "no_tumor": {
+   "brain_area_fraction": 0.4716808598439376,
+   "lrp_pos_in_brain": 0.49944955811781044,
+   "gradcam_in_brain": 0.6738632917404175,
+   "spearman": 0.07913375573528428,
+   "top15_iou": 0.13515635378527716,
+   "lrp_conservation_ratio": 0.05769683567659206,
+   "lrp_deletion_auc": 0.6033457061823677,
+   "lrp_insertion_auc": 0.7293801430393668,
+   "gradcam_deletion_auc": 0.5878243735607933,
+   "gradcam_insertion_auc": 0.7350302724277272,
+   "random_deletion_auc": 0.4707839664290933,
+   "random_insertion_auc": 0.6271023785366732
+  },
+  "pituitary_tumor": {
+   "brain_area_fraction": 0.4637850765306122,
+   "lrp_pos_in_brain": 0.45512168765068056,
+   "gradcam_in_brain": 0.4936147455871105,
+   "spearman": 0.11021779030729047,
+   "top15_iou": 0.11887443235323752,
+   "lrp_conservation_ratio": 0.08335112667362289,
+   "lrp_deletion_auc": 0.2957067376375198,
+   "lrp_insertion_auc": 0.4690261489152908,
+   "gradcam_deletion_auc": 0.17050523817539215,
+   "gradcam_insertion_auc": 0.37212607204914094,
+   "random_deletion_auc": 0.20129972100257873,
+   "random_insertion_auc": 0.31231308102607724
+  }
+ }
+}

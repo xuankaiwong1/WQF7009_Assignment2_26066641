@@ -1,0 +1,16 @@
+{
+ "frame_width_px": 16,
+ "frame_area_fraction": 0.26530611515045166,
+ "acc_original": 0.76,
+ "acc_frame_blacked": 0.748,
+ "acc_centre_blacked_equal_area": 0.428,
+ "pred_changed_frame": 0.052,
+ "pred_changed_centre": 0.424,
+ "mean_target_prob_drop_frame": 0.025083553045988083,
+ "mean_target_prob_drop_centre": 0.35812142491340637,
+ "attribution_share_in_frame_mean": {
+  "gradcam_features29_14x14": 0.3535013198852539,
+  "gradcam_features22_28x28": 0.14683154225349426,
+  "lrp_positive": 0.2726154923439026
+ }
+}

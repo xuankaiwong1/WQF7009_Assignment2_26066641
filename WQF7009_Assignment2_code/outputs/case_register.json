@@ -1,0 +1,140 @@
+[
+ {
+  "case": "A",
+  "id": "correct_glioma",
+  "file": "data/brain_mri/testing/glioma_tumor/image(62).jpg",
+  "label": "glioma_tumor",
+  "prediction": "glioma_tumor",
+  "softmax_prob": 0.9029218554496765,
+  "all_probs": {
+   "glioma_tumor": 0.9029218554496765,
+   "meningioma_tumor": 0.01843593828380108,
+   "no_tumor": 0.056224025785923004,
+   "pituitary_tumor": 0.022418173030018806
+  },
+  "reason": "most confident correct glioma_tumor",
+  "target_logit": 2.559340000152588,
+  "lrp_sum": 0.07645063102245331,
+  "lrp_conservation_ratio": 0.029871228917570672,
+  "lrp_pos_in_brain": 0.5014976859092712,
+  "gradcam_in_brain": 0.8973498940467834,
+  "brain_area_fraction": 0.385921556122449,
+  "spearman_lrp_gradcam": -0.05099893883621985,
+  "top15_iou_lrp_gradcam": 0.15001195790816327
+ },
+ {
+  "case": "B",
+  "id": "correct_meningioma",
+  "file": "data/brain_mri/testing/meningioma_tumor/image(123).jpg",
+  "label": "meningioma_tumor",
+  "prediction": "meningioma_tumor",
+  "softmax_prob": 0.9649346470832825,
+  "all_probs": {
+   "glioma_tumor": 0.005723428446799517,
+   "meningioma_tumor": 0.9649346470832825,
+   "no_tumor": 0.023332685232162476,
+   "pituitary_tumor": 0.006009268574416637
+  },
+  "reason": "most confident correct meningioma_tumor",
+  "target_logit": 3.6400697231292725,
+  "lrp_sum": 0.6525933742523193,
+  "lrp_conservation_ratio": 0.17928045996088832,
+  "lrp_pos_in_brain": 0.11489234119653702,
+  "gradcam_in_brain": 0.0502183772623539,
+  "brain_area_fraction": 0.5657684948979592,
+  "spearman_lrp_gradcam": 0.6200320459646943,
+  "top15_iou_lrp_gradcam": 0.46568007010028234
+ },
+ {
+  "case": "C",
+  "id": "correct_no_tumour",
+  "file": "data/brain_mri/testing/no_tumor/image(5).jpg",
+  "label": "no_tumor",
+  "prediction": "no_tumor",
+  "softmax_prob": 0.9806700944900513,
+  "all_probs": {
+   "glioma_tumor": 0.006678150035440922,
+   "meningioma_tumor": 0.005811779294162989,
+   "no_tumor": 0.9806700944900513,
+   "pituitary_tumor": 0.006839944515377283
+  },
+  "reason": "most confident correct no_tumor",
+  "target_logit": 3.910597801208496,
+  "lrp_sum": 0.22216598689556122,
+  "lrp_conservation_ratio": 0.05681125960509287,
+  "lrp_pos_in_brain": 0.2512128949165344,
+  "gradcam_in_brain": 0.4706176817417145,
+  "brain_area_fraction": 0.2980110012755102,
+  "spearman_lrp_gradcam": 0.0987740018289007,
+  "top15_iou_lrp_gradcam": 0.1318796992481203
+ },
+ {
+  "case": "D",
+  "id": "correct_pituitary",
+  "file": "data/brain_mri/testing/pituitary_tumor/image(31).jpg",
+  "label": "pituitary_tumor",
+  "prediction": "pituitary_tumor",
+  "softmax_prob": 0.9400466680526733,
+  "all_probs": {
+   "glioma_tumor": 0.012197280302643776,
+   "meningioma_tumor": 0.010425308719277382,
+   "no_tumor": 0.03733076527714729,
+   "pituitary_tumor": 0.9400466680526733
+  },
+  "reason": "most confident correct pituitary_tumor",
+  "target_logit": 3.0139999389648438,
+  "lrp_sum": 0.24207927286624908,
+  "lrp_conservation_ratio": 0.08031827397760036,
+  "lrp_pos_in_brain": 0.5685828328132629,
+  "gradcam_in_brain": 0.6010246872901917,
+  "brain_area_fraction": 0.6442721619897959,
+  "spearman_lrp_gradcam": 0.16091275443064673,
+  "top15_iou_lrp_gradcam": 0.137266752285261
+ },
+ {
+  "case": "E",
+  "id": "FN_tumour_missed",
+  "file": "data/brain_mri/testing/glioma_tumor/image(82).jpg",
+  "label": "glioma_tumor",
+  "prediction": "no_tumor",
+  "softmax_prob": 0.9634328484535217,
+  "all_probs": {
+   "glioma_tumor": 0.011921845376491547,
+   "meningioma_tumor": 0.012229404412209988,
+   "no_tumor": 0.9634328484535217,
+   "pituitary_tumor": 0.012415948323905468
+  },
+  "reason": "false negative: tumour predicted as no_tumor",
+  "target_logit": 3.414853096008301,
+  "lrp_sum": 0.1808890700340271,
+  "lrp_conservation_ratio": 0.052971259655495116,
+  "lrp_pos_in_brain": 0.4489871561527252,
+  "gradcam_in_brain": 0.9751389622688293,
+  "brain_area_fraction": 0.4944595025510204,
+  "spearman_lrp_gradcam": -0.05661790097545084,
+  "top15_iou_lrp_gradcam": 0.0593864339994371
+ },
+ {
+  "case": "F",
+  "id": "tumour_type_confusion",
+  "file": "data/brain_mri/testing/glioma_tumor/image(2).jpg",
+  "label": "glioma_tumor",
+  "prediction": "meningioma_tumor",
+  "softmax_prob": 0.9085633158683777,
+  "all_probs": {
+   "glioma_tumor": 0.018216663971543312,
+   "meningioma_tumor": 0.9085633158683777,
+   "no_tumor": 0.05466530844569206,
+   "pituitary_tumor": 0.018554622307419777
+  },
+  "reason": "tumour-type confusion",
+  "target_logit": 2.776182174682617,
+  "lrp_sum": 0.20095062255859375,
+  "lrp_conservation_ratio": 0.0723838026161115,
+  "lrp_pos_in_brain": 0.6947271227836609,
+  "gradcam_in_brain": 0.7287197709083557,
+  "brain_area_fraction": 0.5164620535714286,
+  "spearman_lrp_gradcam": 0.08835778525754925,
+  "top15_iou_lrp_gradcam": 0.15001195790816327
+ }
+]

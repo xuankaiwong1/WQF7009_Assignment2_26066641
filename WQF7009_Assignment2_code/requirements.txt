@@ -1,0 +1,10 @@
+# Versions used for the reported results (Python 3.13, Windows 11, NVIDIA RTX 5070).
+# For GPU: pip install torch==2.11.0 torchvision==0.26.0 --index-url https://download.pytorch.org/whl/cu128
+torch==2.11.0
+torchvision==0.26.0
+numpy==2.5.4
+scikit-learn==1.9.1
+scipy==1.18.1
+opencv-python==5.1.0.95
+matplotlib==3.11.2
+pandas==3.1.1
